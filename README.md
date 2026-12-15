@@ -112,7 +112,7 @@ ___
 - Keep networking and view logic organized for easier testing and maintenance
 
 🔗 [GitHub Repository](https://github.com/lidiiadevs/NetworkingProject)
-*App credits:* [Karin Prater](https://www.youtube.com/@KarinPrater)
+*App credits:* [Karin Prater](https://www.youtube.com/@SwiftyPlace)
 
 <br clear="right"/>
 
@@ -149,7 +149,7 @@ ___
 - Browse and search Studio Ghibli films
 
 🔗 [GitHub Repository](https://github.com/lidiiadevs/GhibliSwiftUIApp)
-*App credits:* [Karin Prater](https://www.youtube.com/@KarinPrater)
+*App credits:* [Karin Prater](https://www.youtube.com/@SwiftyPlace)
 
 <br clear="right"/>
 
