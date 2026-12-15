@@ -105,6 +105,7 @@ ___
 
 **Features:**
 - Build an intuitive interface with SwiftUI
+- Fetch and present data from the [DummyJSON API](https://dummyjson.com/)
 - Fetch and present data from a network API
 - Handle complex list updates while keeping data flow predictable and consistent
 - Manage loading, success, and error states
