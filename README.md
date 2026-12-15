@@ -98,6 +98,24 @@ ___
 
 
 ---
+### NetworkingProject
+<img align="right" src="https://github.com/lidiiadevs/GhibliSwiftUIApp/blob/main/GhibliSwiftUIApp/Preview%20Assets/gif.gif" width="170" alt="NetworkingProject Demo"/>
+
+*A SwiftUI app focused on networking, responsive interfaces, and reliable data flow.*
+
+**Features:**
+- Build an intuitive interface with SwiftUI
+- Fetch and present data from a network API
+- Handle complex list updates while keeping data flow predictable and consistent
+- Manage loading, success, and error states
+- Keep networking and view logic organized for easier testing and maintenance
+
+🔗 [GitHub Repository](https://github.com/lidiiadevs/NetworkingProject)
+
+<br clear="right"/>
+
+
+---
 ### Encore App
 <img align="right" src="https://github.com/lidiiadevs/Encore/blob/dev/Encore/EncoreGIF.gif?raw=true" width="170" alt="Encore Demo"/>
 
