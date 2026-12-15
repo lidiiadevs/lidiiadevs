@@ -99,7 +99,7 @@ ___
 
 ---
 ### NetworkingProject
-<img align="right" src="https://github.com/lidiiadevs/GhibliSwiftUIApp/blob/main/GhibliSwiftUIApp/Preview%20Assets/gif.gif" width="170" alt="NetworkingProject Demo"/>
+<img align="right" src="https://github.com/lidiiadevs/NetworkingProject/blob/main/NetworkingProject/gifNetworkingApp.gif" width="170" alt="NetworkingProject Demo"/>
 
 *A SwiftUI app focused on networking, responsive interfaces and reliable data flow.*
 
@@ -111,7 +111,7 @@ ___
 - Keep networking and view logic organized for easier testing and maintenance
 
 🔗 [GitHub Repository](https://github.com/lidiiadevs/NetworkingProject)
-**App credits:** [Karin Prater](https://www.youtube.com/@KarinPrater)
+*App credits:* [Karin Prater](https://www.youtube.com/@KarinPrater)
 
 <br clear="right"/>
 
@@ -148,7 +148,7 @@ ___
 - Browse and search Studio Ghibli films
 
 🔗 [GitHub Repository](https://github.com/lidiiadevs/GhibliSwiftUIApp)
-**App credits:** [Karin Prater](https://www.youtube.com/@KarinPrater)
+*App credits:* [Karin Prater](https://www.youtube.com/@KarinPrater)
 
 <br clear="right"/>
 
